@@ -64,6 +64,8 @@ body::before {
     letter-spacing: 4px;
     color: #1a1a1a;
     transition: color 0.3s;
+    text-decoration: none;
+    cursor: pointer;
 }
 
 .logo:hover {
